@@ -1,0 +1,12 @@
+{
+  "name": "neon-flux-multiplayer",
+  "version": "1.0.0",
+  "description": "NEON FLUX ∞ — Online Multiplayer Server",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.17.0"
+  }
+}
